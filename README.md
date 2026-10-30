@@ -1,2 +1,2 @@
 # KINDER
-Codes will be available soon!
+Code will be available soon!
