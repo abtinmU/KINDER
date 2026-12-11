@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "kinder"
+version = "0.1.0"
+description = "PyTorch prototype-space erasure for fair representation learning"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["torch>=2.2"]
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{name = "Abtin Mogharabin"}]
+
+[project.urls]
+Repository = "https://github.com/abtinmU/KINDER"
+Paper = "https://arxiv.org/abs/2611.00264"
+
+[tool.setuptools]
+packages = ["kinder"]
