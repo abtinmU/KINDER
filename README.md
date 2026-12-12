@@ -2,7 +2,9 @@
 
 [Paper](https://arxiv.org/abs/2611.00264) · NeurIPS 2026
 
-KINDER is a concept erasure layer for fair representation learning. It maps encoder embeddings into a kernel feature space, estimates directions along which sensitive-group prototypes differ, and projects the embeddings onto the orthogonal complement of those directions. Place it between an encoder and a task head, or fit it to embeddings from a frozen encoder. This repository holds the standalone PyTorch layer, and the full experiment code for the paper will also be released here soon.
+KINDER is a concept erasure layer for fair representation learning. It maps encoder embeddings into a kernel feature space, estimates directions along which sensitive-group prototypes differ, and projects the embeddings onto the orthogonal complement of those directions. Place it between an encoder and a task head, or fit it to embeddings from a frozen encoder. 
+
+This repository holds the standalone PyTorch layer, and the full experiment code for the paper will also be released here soon.
 
 
 ## Get started
